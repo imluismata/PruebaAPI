@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consumo de API</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Directorio de Usuarios</h1>
+    <p>Luis Miguel Mata Miranda</p>
+  </header>
+
+  <main class="container">
+    <div class="controls">
+      <button id="btnCargar">Cargar Usuarios</button>
+      <input
+        type="text"
+        id="inputBuscar"
+        placeholder="Buscar usuario por nombre..."
+      />
+    </div>
+
+    <div id="loader" class="loader oculto">
+      <div class="spinner"></div>
+      <p>Cargando usuarios...</p>
+    </div>
+
+    <div id="mensaje" class="mensaje"></div>
+
+    <section id="contenedorUsuarios" class="grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
